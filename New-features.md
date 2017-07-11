@@ -1,1 +1,3 @@
-# New features
+# Dashboard
+
+[feature-dashboard](Dashboard specifications)
