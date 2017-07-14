@@ -29,7 +29,7 @@ For now, there are 2 main things that need to be added to MONARC's core in order
 An easy way to compare a single risk analysis with another would be through the use of snapshots since they reflect the state of a risk analysis at the exact moment at which it is done.
 So our aim here is to get regular snapshots over time. An option should be added in the snapshot menu.
 
-{IMG PLACEHOLDER}
+[[images/Backend_AutoSnapshot.gif]]
 
 Here are the available options listed in the dropdown list which will be near a casual toggle button switch.
 
@@ -79,12 +79,12 @@ In order to expose the general status of the selected analysis, the overview wil
 
 The overview tab will then be composed of 4 same sized areas splitting the available space as follow :
 
-{IMG PLACEHOLDER}
+[[images/Frontend_Overview_Layout_Components.PNG]]
 
 3 of these areas must offer a drilldown view : one must always be able to have more precise information while deepening its browsing.
 Indeed, in each of these 3 areas, multiple charts must be nested as layers.
 
-{3 areas IMG PLACEHOLDER}
+[[images/Frontend_Overview_Layout_Drilldown.PNG]]
 
 ##### 12) Components
 ###### 12a. Risks
@@ -176,7 +176,7 @@ Representation of an element in the previously described list :
 |---|
 
 |#| Vulnerability label | Occurrences | Max risk value associated
-|---|---|---|---|---|---|
+|---|---|---|---|
 |1| Lack of a system hardening policy | 4 | 48
 
 
@@ -203,7 +203,7 @@ These few options must be available along with the plot :
 #### II.2) Decision support
 ##### 21) Layout
 
-{IMG PLACEHOLDER : main decision tab layout}
+[[images/Frontend_Decision_Support_Layout_Components.PNG]]
 
 The decision support view must be composed of 2 areas splitting the available space at screen horizontally. It must be possible for the user to drag a delimiter between the two areas to cleanse the view.
 The 2 areas will both display a list of textual elements. These elements should be highlighted when clicked the first time.
@@ -280,7 +280,7 @@ Here is how the score must be calculated for each option :
 ---
 #### II.3) Perspective
 ##### 31) Layout
-{IMG PLACEHOLDER : perspective tab layout}
+[[images/Frontend_Perspective_Layout_Components.PNG]]
 
 This last view of the dashboard is meant to compare two snapshot of the risk analysis : the one currently in use and another one that one must be able to load through an upload field.
 
