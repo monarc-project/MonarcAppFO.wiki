@@ -71,8 +71,7 @@ The overview tab will then be composed of 4 areas splitting the available space 
 
 [[images/Frontend_Overview_Layout_Components.PNG]]
 
-
-> In fact, one should be
+> In fact, for this dashboard some components should provide a drilldown view of the data. It means that the user should be able to deepen its browsing by clicking the parts in which he is interested, as the following picture shows :
 
 [[images/Frontend_Overview_Layout_Drilldown.PNG]]
 
@@ -94,6 +93,8 @@ The first component of the overview tab is composed of 2 layered charts. Browsin
 |2| Presented as a column chart
 |3| Display relative or absolute values (%)
 |4| Display as total (aggregated) or split on their risk level (weak/medium/strong)
+
+[[images/12a_1.PNG]]
 
 | # |Second layer : Risk list associated to the previously selected asset |
 |---|---|
