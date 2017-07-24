@@ -5,16 +5,16 @@
 ## Purpose & objectives
 MONARC, enabling various sized organisms to do a risk assessment quickly thanks to its optimized method, will need additional capabilities.
 Based on the different risk analysis done thus far fall in the following scheme:
-* The first iteration of the analysis cycle is often done by a consultant
-* The risk analysis is then monitored by the firm's CISO
+* The first iteration of the analysis cycle is often done by a **consultant**
+* The risk analysis is then monitored by the firm's **CISO**
 
-So it has been decided that the application shall provide precise and meaningful information targeted to mainly these 2 different types of users with the use of a dashboard.
+So it has been decided that the application shall provide precise and meaningful information targeted to mainly these **2 different types of users** with the use of a dashboard.
 
 In order to present information with added value, it is necessary to modify and add a few things in the data model. These modifications are detailed in the part describing [backend specifications](https://github.com/monarc-project/MonarcAppFO/wiki/dashboard_backend_specs).
 Then, the dashboard's goal is to access specific data from the risk analysis to fulfill the following objectives :
-* Provide a synthetic view of a risk analysis
-* Be a support tool for decision-making  that provides specific guidance while respecting organization's strategy
-* Highlight chronologically relevant information
+* Provide a **synthetic view** of a risk analysis
+* Be a support tool for **decision-making**  that provides specific guidance while respecting organization's strategy
+* Highlight **chronologically** relevant information
 
 The [frontend specifications part](https://github.com/monarc-project/MonarcAppFO/wiki/dashboard_frontend_specs) describes how to achieve the aforementioned objectives.
 
