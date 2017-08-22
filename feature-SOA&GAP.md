@@ -44,7 +44,9 @@ This views will show a table like in *figure 6* for each referential arranged by
 
 ## Back End Specifications
 
-[[/images/SOA/men-at-work.png =200x210]]
+<img src="https://github.com/monarc-project/MonarcAppFO/wiki/images/SOA/men-at-work.png" width="20%">
+
+
 
 
 
