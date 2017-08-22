@@ -1,5 +1,4 @@
 * [Home](https://github.com/monarc-project/MonarcAppFO/wiki)
-* [Dashboard specifications](https://github.com/monarc-project/MonarcAppFO/wiki/feature-dashboard)
-    * [Backend](https://github.com/monarc-project/MonarcAppFO/wiki/dashboard_backend_specs)
-    * [Frontend](https://github.com/monarc-project/MonarcAppFO/wiki/dashboard_frontend_specs)
-* [SOA & GAP Analysys specifications](https://github.com/monarc-project/MonarcAppFO/wiki/feature-SOA&GAP)
+* [Quick-Start](https://github.com/monarc-project/MonarcAppFO/wiki/quick-start)
+* [Documentation](https://github.com/monarc-project/MonarcAppFO/wiki/documentation)
+* [New features](https://github.com/monarc-project/MonarcAppFO/wiki/New-features)

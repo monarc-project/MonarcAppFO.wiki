@@ -1,5 +1,5 @@
-# Dashboard
+- [Dashboard specifications](feature-dashboard)
+ * [Backend](dashboard_backend_specs)
+ * [Frontend](dashboard_frontend_specs)
 
-[Dashboard specifications](feature-dashboard)
-
-[SOA & GAP Analysis specifications](feature-SOA&GAP)
+- [SOA & GAP Analysis specifications](feature-SOA&GAP)
