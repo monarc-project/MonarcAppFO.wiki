@@ -13,8 +13,10 @@ A risks analysis could pick 1 to n referentials on monarc-common DB. *See figure
 
 [[/images/SOA/Edit_risk_analysis.png]]
 *Figure No 1*
+
 [[/images/SOA/Edit_risk_analysis(2).png]]
 *Figure No 2*
+
 [[/images/SOA/Edit_risk_analysis(3).png]]
 *Figure No 3*
 
@@ -42,7 +44,7 @@ This views will show a table like in *figure 6* for each referential arranged by
 
 ## Back End Specifications
 
-[[/images/SOA/men-at-work.png]]
+[[/images/SOA/men-at-work.png =200x210]]
 
 
 
