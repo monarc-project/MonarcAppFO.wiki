@@ -42,7 +42,34 @@ This views will show a table like in *figure 6* for each referential arranged by
 [[/images/SOA/TableSOA.png]]
 *Figure No 6*
 
+### Adding an SOA
+
+The customers or the CASES team have to add SOA. Customers for their own use and CASES to share via the common DB.
+The view for CASES must be implemented in the Back office and for the custommer in the Knowledge Base Management.
+
+### Link the SOA and the informations risks
+
+The view to create or modify a risk must be modified to include the measures of the new or existing SOA (like the ISO 27002 measure actually). This link can be done on the risk sheet but also in the Knowledge Base for the client side.
+
+### Export the ANR
+A person who export an ANR can choose, if he wants or not export also the SOA part. So the export view has to be modified too.
+
 ## Back End Specifications
+### Prerequisites
+To avoid a double charge of work, the modification concerning the database and especially the multilingualism one in MonarcAPPFO#7 has to be done.Indeed the SOA will bring new fields which would be translated.
+
+### Modification in the DB (non-exhaustive list)
+The ISO 27002 measures (e.g. 27001 Annexe A) must be changed, indeed currently we can only attach 3 measures maximum to one risk (e.g. amvs table). With the new functionality, an N-N table has to be created between the amv and the measures. (the amvs table represents the Knowledge Base).  
+
+Following the same principle the table intances_risks which represent the current risk in the ANR has to be linked with the measures (proposed by CASES and added by the user).
+
+A new table must be created to handle the SOA (name etc..)
+
+A new table must be created to handle the link between the SOA and the measures.
+
+## Priority in the dev.
+
+The project can be cut in different phases which do not have the same priority.
 
 <img src="https://github.com/monarc-project/MonarcAppFO/wiki/images/SOA/men-at-work.png" width="20%">
 
