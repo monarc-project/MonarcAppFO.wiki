@@ -46,12 +46,15 @@ This views will show a table like in *figure 6* for each referential arranged by
 
 The customers or the CASES team have to add SOA. Customers for their own use and CASES to share via the common DB.
 The view for CASES must be implemented in the Back office and for the custommer in the Knowledge Base Management.
+This view replace the "27002 controls" view. 
 
-### Link the SOA and the informations risks
+### Link the SOA and the informations risks views
 
-The view to create or modify a risk must be modified to include the measures of the new or existing SOA (like the ISO 27002 measure actually). This link can be done on the risk sheet but also in the Knowledge Base for the client side.
+The view to create or modify a risk must be modified to include the measures of the new or existing SOA (like the ISO 27002 measure actually). This link can be done on the risk sheet (figure 4 & 5) but also in the Knowledge Base for the client side.
 
-### Export the ANR
+[[/images/SOA/KB_risk_view.png]]
+
+### Export the ANR view
 A person who export an ANR can choose, if he wants or not export also the SOA part. So the export view has to be modified too.
 
 [[/images/SOA/SOA_export_SOA.png]]
@@ -75,6 +78,9 @@ The SOA is characterised by :
 - A little description
 
 All this information can be translated in several languages.
+CASES offer some SOA (including measures) (in the common DB) managed by the Back Office. The client can also add is own referential by analysis (via the knowledge base).
+
+Proposal : can be interesting to add for the whole customer environment ?
 
 ### The measures
 A measure is characterised by :
@@ -88,6 +94,11 @@ All this information can be translated in several languages.
 A SOA have to be attached to 0..N measures. A measure can be attached to 0..1 SOA.
 The deletion of a measure or all the measures don't involve the deletion of the SOA.
 The deletion of the SOA involved the deletion of the attached measures.
+
+### The link between the SOA and the risks
+As mentioned in the figures 4 and 5, a link between the SOA and the risks have to be created.
+A risk can have 0..N measures from 0..N SOA.
+This link can be done at the "instances" level and at the "AMVs" level (cf tables in DB). Following the same rules that are existing for the risks. A measure added at the "AMVs" level is available for all the analysis. A measure added at the "instance" level is just available for this instance.
 
 ## Priority in the dev.
 The project can be cut in different phases which do not have the same priority.
