@@ -54,6 +54,8 @@ The view to create or modify a risk must be modified to include the measures of 
 ### Export the ANR
 A person who export an ANR can choose, if he wants or not export also the SOA part. So the export view has to be modified too.
 
+[[/images/SOA/SOA_export_SOA.png]]
+
 ## Back End Specifications
 ### Prerequisites
 To avoid a double charge of work, the modification concerning the database and especially the multilingualism one in MonarcAPPFO#7 has to be done.Indeed the SOA will bring new fields which would be translated.
@@ -67,9 +69,30 @@ A new table must be created to handle the SOA (name etc..)
 
 A new table must be created to handle the link between the SOA and the measures.
 
-## Priority in the dev.
+### The SOA
+The SOA is characterised by :
+- Its name
+- A little description
 
+All this information can be translated in several languages.
+
+### The measures
+A measure is characterised by :
+- A Reference
+- A control
+- A requirement
+-
+All this information can be translated in several languages.
+
+### The link between the SOA and its measures
+A SOA have to be attached to 0..N measures. A measure can be attached to 0..1 SOA.
+The deletion of a measure or all the measures don't involve the deletion of the SOA.
+The deletion of the SOA involved the deletion of the attached measures.
+
+## Priority in the dev.
 The project can be cut in different phases which do not have the same priority.
+
+
 
 <img src="https://github.com/monarc-project/MonarcAppFO/wiki/images/SOA/men-at-work.png" width="20%">
 
