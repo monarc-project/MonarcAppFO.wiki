@@ -46,7 +46,7 @@ This views will show a table like in *figure 6* for each referential arranged by
 
 The customers or the CASES team have to add SOA. Customers for their own use and CASES to share via the common DB.
 The view for CASES must be implemented in the Back office and for the custommer in the Knowledge Base Management.
-This view replace the "27002 controls" view. 
+This view replace the "27002 controls" view.
 
 ### Link the SOA and the informations risks views
 
@@ -87,7 +87,9 @@ A measure is characterised by :
 - A Reference
 - A control
 - A requirement
--
+
+The measures can be grouped in different themes which can be imbricated one within the other. For example, in the figure 6, the point 5.1 is imbricated in the point 5 and the 5.1.1 is the control.
+
 All this information can be translated in several languages.
 
 ### The link between the SOA and its measures
@@ -99,6 +101,14 @@ The deletion of the SOA involved the deletion of the attached measures.
 As mentioned in the figures 4 and 5, a link between the SOA and the risks have to be created.
 A risk can have 0..N measures from 0..N SOA.
 This link can be done at the "instances" level and at the "AMVs" level (cf tables in DB). Following the same rules that are existing for the risks. A measure added at the "AMVs" level is available for all the analysis. A measure added at the "instance" level is just available for this instance.
+
+### The GAP analysis
+The GAP analysis takes all the measures grouped by SOA which are present in the current risk analysis. For each measure we can precise diffenrent field :
+- A justification
+- A list of evidences
+- A list of actions to take
+- A score who repensents the level of compliance
+
 
 ## Priority in the dev.
 The project can be cut in different phases which do not have the same priority.
