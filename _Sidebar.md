@@ -1,4 +1,4 @@
 * [Home](https://github.com/monarc-project/MonarcAppFO/wiki)
-* [Quick-Start](https://github.com/monarc-project/MonarcAppFO/wiki/quick-start)
-* [Documentation](https://github.com/monarc-project/MonarcAppFO/wiki/documentation)
+* [Documentation](http://monarc.lu/pages/documentation)
+* [Community](http://monarc.lu/pages/community)
 * [New features](https://github.com/monarc-project/MonarcAppFO/wiki/New-features)
