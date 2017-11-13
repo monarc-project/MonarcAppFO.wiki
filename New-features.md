@@ -4,4 +4,4 @@
 
 - [SOA & GAP Analysis specifications](feature-SOA&GAP)
 
-- [Oraganizations](feature-organizations)
+- [Organizations](feature-organizations)
