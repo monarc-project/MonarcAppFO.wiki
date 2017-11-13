@@ -3,3 +3,5 @@
   * [Frontend](dashboard_frontend_specs)
 
 - [SOA & GAP Analysis specifications](feature-SOA&GAP)
+
+- [Oraganizations](feature-organizations)
