@@ -62,10 +62,10 @@ the following attributes:
 
 _proxyAlias_ and _server_id_ attributes are now useless.
 
-We should consider to replace _first_user_firstname_, _first_user_lastname_ and
-_first_user_email_ by a relation to a User object. The downside is that this
-contact user should of course be present in the database.
-
 Below, the corresponding diagram:
 
 [[/images/organization/organization.png]]
+
+We should consider to replace _first_user_firstname_, _first_user_lastname_ and
+_first_user_email_ by a relation to a User object. The downside is that this
+contact user should of course be present in the database.
