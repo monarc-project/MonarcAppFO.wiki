@@ -1,8 +1,10 @@
 # Objective
 
-Add way to create organizations in MONARC.
+Add way to create organizations in MONARC.  
 This will be a first step before merging the back office with the MONARC software.
 
+
+# Specifications
 
 An organization is basically composed of users.
 These users can share different risk analysis with different levels of permission.
@@ -19,7 +21,7 @@ The administrator of an organization will be able to manage:
 [[/images/organization/organization.png]]
 
 
-Actually a _Client_ object is defined by the following attributes:
+Actually a _Client_ object in the back office is defined by the following attributes:
 
 - id
 - model_id
