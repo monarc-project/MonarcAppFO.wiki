@@ -41,11 +41,11 @@ We should merge _Client_ object in the new _Organization_ object defined with th
 
 - id
 - name
-- logo
+- logo_id
 - templates
 - users
 - anrs
-- models
+- models (previously _model_id_, we now have a list of models available for an organization)
 - contact_email
 - first_user_firstname
 - first_user_lastname
@@ -54,3 +54,5 @@ We should merge _Client_ object in the new _Organization_ object defined with th
 - createdAt
 - updater
 - updatedAt
+
+_proxyAlias_ and _server_id_ attributes are now useless.
