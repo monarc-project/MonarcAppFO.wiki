@@ -1,15 +1,18 @@
 # Objective
 
 Add way to create (virtual) organizations in MONARC.  
-This will be a first step before merging the back office with the MONARC software.
+This will be a first step before merging the back office with the MONARC
+software.
 
 
 # Specifications
 
 An organization is basically composed of users.
-These users can share different risk analysis with different levels of permission.
+These users can share different risk analysis with different levels of
+permission.
 
-A user can be the member of several organizations.
+An organization would benefit from MONARC common models, but also will be able
+to use custom models.
 
 The administrator of an organization will be able to manage:
 
@@ -17,9 +20,11 @@ The administrator of an organization will be able to manage:
 - the organization custom logo;
 - custom templates for the deliveries.
 
+A user can be the member of several organizations.
 
 
-Actually a _Client_ object in the back office is defined by the following attributes:
+Actually a _Client_ object in the back office is defined by the following
+attributes:
 
 - id
 - model_id
@@ -37,7 +42,8 @@ Actually a _Client_ object in the back office is defined by the following attrib
 - updatedAt
 
 
-We should merge _Client_ object in the new _Organization_ object defined with the following attributes:
+We should merge _Client_ object in the new _Organization_ object defined with
+the following attributes:
 
 - id
 - name
@@ -55,6 +61,10 @@ We should merge _Client_ object in the new _Organization_ object defined with th
 - updatedAt
 
 _proxyAlias_ and _server_id_ attributes are now useless.
+
+We should consider to replace _first_user_firstname_, _first_user_lastname_ and
+_first_user_email_ by a relation to a User object. The downside is that this
+contact user should of course be present in the database.
 
 Below, the corresponding diagram:
 
