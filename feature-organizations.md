@@ -18,8 +18,6 @@ The administrator of an organization will be able to manage:
 - custom templates for the deliveries.
 
 
-[[/images/organization/organization.png]]
-
 
 Actually a _Client_ object in the back office is defined by the following attributes:
 
@@ -48,7 +46,6 @@ We should merge _Client_ object in the new _Organization_ object defined with th
 - users
 - anrs
 - models (previously _model_id_, we now have a list of models available for an organization)
-- contact_email
 - first_user_firstname
 - first_user_lastname
 - first_user_email
@@ -58,3 +55,7 @@ We should merge _Client_ object in the new _Organization_ object defined with th
 - updatedAt
 
 _proxyAlias_ and _server_id_ attributes are now useless.
+
+Below, the corresponding diagram:
+
+[[/images/organization/organization.png]]
