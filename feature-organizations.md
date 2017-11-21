@@ -7,6 +7,8 @@ software.
 
 # Specifications
 
+## Model
+
 An organization is basically composed of users.
 These users can share different risk analysis with different levels of
 permission.
@@ -69,3 +71,12 @@ Below, the corresponding diagram:
 We should consider to replace _first_user_firstname_, _first_user_lastname_ and
 _first_user_email_ by a relation to a User object. The downside is that this
 contact user should of course be present in the database.
+
+
+## User interface
+
+- knowledge base view;
+- organization administration view;
+
+
+The views to manage servers and the clients are now useless.
