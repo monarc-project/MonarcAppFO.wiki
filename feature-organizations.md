@@ -73,10 +73,12 @@ _first_user_email_ by a relation to a User object. The downside is that this
 contact user should of course be present in the database.
 
 
-## User interface
+## User interfaces
 
-- knowledge base view;
-- organization administration view;
+Directly impacted user interfaces
+
+- knowledge base view (already present in MONARC FO);
+- organization administration view (new view);
 
 
 The views to manage servers and the clients are now useless.
