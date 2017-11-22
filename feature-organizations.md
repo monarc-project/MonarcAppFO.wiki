@@ -1,9 +1,7 @@
 # Objective
 
-Add way to create (virtual) organizations in MONARC.  
-This will _merge_ the back office with the MONARC
+Add way to create organizations in MONARC and integrate (_merge_) the back office with the MONARC
 software.
-
 
 # Specifications
 
