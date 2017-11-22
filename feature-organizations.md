@@ -6,12 +6,20 @@ software.
 
 # Rationale and Goals
 
-- MONARC architecture is currently too complicated:
-  - complicated deployment and updates;
-  - the creation of new clients (organizations) is also way too complicated (requires a cron job, an Internet connection, new database for each client, a proxy alias for each client, etc.);
-- an other goal is to have more decentralized models (the back office is a central point)
-- the back office can also be a failure point (and the models are directly provided by the database server without proper API. Technique of another century.)
+
+- MONARC architecture is currently quite complicated:
+  - keep potential new contributors away;
+  - complicated deployment (requires several servers) and updates;
+  - the creation (thanks to ansible) of new clients (organizations) is also way too complicated (requires a cron job, an Internet connection, new database for each client, a proxy alias for each client, etc.) and is slow;
+  - the deletion (thanks to ansible) of clients is just partial;
+  - this is costly to maintain and will slow our developments.
+- an other goal is to have a more decentralized model (the back office is a central point):
+  - (public) risk models should be shareable (and exportable/importable) between organizations. This would be easy for a specific MONARC instance. Also this would be doable between MONARC instances via an API (with some development efforts).
+- the back office is a failure point. Models are directly provided by the database of the server, without a proper API. A technique of another century. If the back office is down (or just the database service) some functionalities of the front offices are blocked;
 - when switching from [Angular to Vue.js](https://github.com/monarc-project/MonarcAppFO/wiki/feature-front-end) it will be a waste of time to rewrite views from the back office that are already present in MONARC (and views to manage servers and clients will simply disappear)
+
+
+Consequently the main goal is to simplify the architecture of MONARC. Make MONARC more decentralized. And make future developments easier.
 
 
 # Specifications
