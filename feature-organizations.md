@@ -1,7 +1,18 @@
-# Objective
+# Prensentation
 
 Add way to create organizations in MONARC and integrate (_merge_) the back office with the MONARC
 software.
+
+
+# Rationale and Goals
+
+- MONARC architecture is currently too complicated:
+  - complicated deployment and updates;
+  - the creation of new clients (organizations) is also way too complicated (requires a cron job, an Internet connection, new database for each client, a proxy alias for each client, etc.);
+- an other goal is to have more decentralized models (the back office is a central point)
+- the back office can also be a failure point (and the models are directly provided by the database server without proper API. Technique of another century.)
+- when switching from Angular to Vue.js it would be useless to rewrite views from the back office that are already present in MONARC (and views to manage servers and clients will simply disappear)
+
 
 # Specifications
 
