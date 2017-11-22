@@ -9,6 +9,8 @@ software.
 
 ## Model
 
+### Organization
+
 An organization is basically composed of users.
 These users can share different risk analysis with different levels of
 permission.
@@ -82,3 +84,10 @@ Directly impacted user interfaces
 
 
 The views to manage servers and the clients are now useless.
+
+
+
+# Migration
+
+Former clients will become the new MONARC organizations.  
+For current MONARC installations with a back office, this means that each client on the different FO servers will be migrated as an Ornganization in a **single** MONARC instance.
