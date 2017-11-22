@@ -7,7 +7,7 @@ software.
 
 # Specifications
 
-## Model
+## Database model
 
 ### Organization
 
@@ -73,6 +73,15 @@ Below, the corresponding diagram:
 We should consider to replace _first_user_firstname_, _first_user_lastname_ and
 _first_user_email_ by a relation to a User object. The downside is that this
 contact user should of course be present in the database.
+
+### Models
+
+A model could have:
+
+- an owner;
+- a visibility attribute (public/private);
+
+It could be possible to copy a (public) model.
 
 
 ## User interfaces
