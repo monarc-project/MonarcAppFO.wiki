@@ -1,6 +1,6 @@
 # Prensentation
 
-Add way to create organizations in MONARC and integrate (_merge_) the back office with the MONARC
+Add a way to create organizations in MONARC and integrate (_merge_) the back office with the MONARC
 software.
 
 
