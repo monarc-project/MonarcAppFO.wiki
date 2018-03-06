@@ -18,7 +18,6 @@ Then, the dashboard's goal is to access specific data from the risk analysis to 
 
 The [frontend specifications part](https://github.com/monarc-project/MonarcAppFO/wiki/dashboard_frontend_specs) describes how to achieve the aforementioned objectives.
 
----
 
 ## Development
 
