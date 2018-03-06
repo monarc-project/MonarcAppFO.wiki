@@ -2,7 +2,7 @@
 
 Add the possibility for an administrator of a MONARC instance to set custom templates for deliveries.
 
-> This feature is also covered in the frame of [this more major feature](https://github.com/monarc-project/MonarcAppFO/wiki/feature-organizations#organization]).
+> This feature is also covered in the frame of [this more major feature](https://github.com/monarc-project/MonarcAppFO/wiki/feature-organizations#organization).
 
 Administrators of a MONARC instance would be able to upload templates for deliveries.
 
