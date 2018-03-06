@@ -7,22 +7,22 @@ software.
 # Rationale and Goals
 
 
+The main goals are:
+- to simplify the architecture of MONARC;
+- to make MONARC more decentralized;
+- to make future developments easier.
+
+
 - MONARC architecture is currently quite complicated:
   - keep potential new contributors away;
   - complicated deployment (requires several servers) and updates;
-  - the creation (thanks to ansible) of new clients (organizations) is also way too complicated (requires a cron job, an Internet connection, new database for each client, a proxy alias for each client, etc.) and is slow;
+  - the creation (thanks to ansible) of new clients (organizations) is also too complicated (requires a cron job, an Internet connection, new database for each client, a proxy alias for each client, etc.) and is slow;
   - the deletion (thanks to ansible) of clients is just partial;
   - this is costly to maintain and will slow our developments.
 - an other goal is to have a more decentralized model (the back office is a central point):
   - (public) risk models should be shareable (and exportable/importable) between organizations. This would be easy for a specific MONARC instance. Also this would be doable between MONARC instances via an API (with some development efforts).
 - the back office is a failure point. Models are directly provided by the database of the server, without a proper API. If the back office is down (or just the database service) some functionalities (like the creation of an analysis) of the front offices are blocked;
 - when switching from Angular to Vue.js [3](https://github.com/monarc-project/MonarcAppFO/wiki/feature-front-end) it will be a waste of time to rewrite views from the back office that are already present in MONARC (because views to manage the servers and the clients could simply be deleted)
-
-
-Consequently the main goals are:
-- to simplify the architecture of MONARC;
-- to make MONARC more decentralized;
-- to make future developments easier.
 
 
 # Specifications
