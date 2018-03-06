@@ -10,7 +10,7 @@ This will be a separated component of MONARC. Ideally also used for the MISP mod
 # Rationale and Goals
 
 - improve the sharing aspect of MONARC;
-- tool for the MONARC clud.
+- tool for the MONARC club.
 
 
 # Technologies
