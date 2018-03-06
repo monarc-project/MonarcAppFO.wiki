@@ -19,3 +19,10 @@ Then, the dashboard's goal is to access specific data from the risk analysis to 
 The [frontend specifications part](https://github.com/monarc-project/MonarcAppFO/wiki/dashboard_frontend_specs) describes how to achieve the aforementioned objectives.
 
 ---
+
+## Development
+
+The first prototype is using [Angular-nvD3](https://github.com/krispo/angular-nvd3), an AngularJS directive for NVD3 reusable charting library (based on D3).
+
+Developments for the dashboard are taking place in the Git branch _nvd3js_:
+https://github.com/monarc-project/ng-client/tree/nvd3js
