@@ -8,21 +8,19 @@ This will be a separated component of MONARC. And ideally also used for the MISP
 
 ## Requirements
 
-- JSON models for MONARC and MISP;
-- validation of JSON models with JSON schema
-- REST API;
-- friendly Web user interface to update models.
-
+- friendly Web user interface to create and update models;
+- validation of JSON models with JSON schema;
+- REST API in order to interact programmatically with the models (at least ability to list models and get details about a model).
 
 
 
 # Rationale and Goals
 
-- improve the sharing aspect of MONARC;
+- improve the sharing aspect of MONARC. A MONARC instance will be able to retrieve new models from contributors thank to this repository;
 - tool for the MONARC club.
 
 
-# Technologies
+# Technologies to use
 
 The tool should preferably be developed with a Python back-end (for example with Flask).  
 Database: SQLAlchemy. Evaluate the pros/cons of using MongoDB (MongoEngine)  
