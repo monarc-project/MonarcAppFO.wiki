@@ -6,4 +6,5 @@ Add the possibility for an administrator of a MONARC instance to set custom temp
 
 Administrators of a MONARC instance would be able to upload templates for deliveries.
 
-One template per languages per step of the MONARC method.
+One template per languages per step of the MONARC method. The default behavior must be to use the [templates bundled with MONARC](https://github.com/monarc-project/MonarcAppFO/tree/master/deliveries/cases).
+
