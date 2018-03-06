@@ -3,11 +3,17 @@
 The goal is to develop a tool to manage MONARC models (JSON) through a simple Web interface (form).  
 The models should be validated with JSON schemas.
 
+This will be a separated component of MONARC. And ideally also used for the MISP models.
+
+
+## Requirements
+
 - JSON models for MONARC and MISP;
 - validation of JSON models with JSON schema
 - REST API;
+- friendly Web user interface to update models.
 
-This will be a separated component of MONARC. Ideally also used for the MISP models.
+
 
 
 # Rationale and Goals
