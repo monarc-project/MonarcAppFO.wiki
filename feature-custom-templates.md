@@ -15,7 +15,7 @@ The default behavior must be to use the [templates bundled with MONARC](https://
 
 * update the models and controllers (zm-client);
 * add a view in the front office for the management of templates (.docx):
-  * ideally: ng-backoffice (deliveries_models.kb_mgmt.html) -> ng-anr (with some tests if in BO/FO)
-  * almost the same page than the page actually used in the back office but
+  * ideally: ng-backoffice (`deliveries_models.kb_mgmt.html` and `create.deliverymodel.html`) → ng-anr (with some tests if we are in BO or FO)
+  * → almost the same page than the page actually used in the back office but
     with the possibility to manage several deliverables per category (maybe thanks to tabs);
  
