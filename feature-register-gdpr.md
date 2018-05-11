@@ -25,8 +25,30 @@ In the second step, a mechanism will be in place to link the register and existi
 
 
 ### The register
-All the fields which have to be stored on the database for one entry of the register are defined in the Article 30 of GDPR "Records of processing activities". 
+All the fields which have to be stored on the database for one entry of the register are defined in the Article 30 of GDPR "Records of processing activities". We have :
+* for all treatment :
+```
+  * the name and contact details of the controller
+  * optional: the joint controller
+  * optional: the controller's representative
+  * optional: the name of the data protection officer (DPO)
+  * the purposes of the processing;
+  * a description of the categories of data subjects and of the categories of personal data
+  * a list of the categories of the different recipients
+  * optional (linked to a checkbox if third country or internation organisation are recipient): ID of the recipient.
+  * optional: (Checkbox in the case of transfers referred to in the 2nd subparagraph of Article 49(1)): the documentation of suitable safeguards
+  * the envisaged time limits for erasure of the different categories of data;
+  * a general description of the technical and organisational security measures referred to in Article 32(1).
+```
 
+* A list for all processor containing :  
+```
+  * the name and contact details of the processor(s) or processors and of each controller on behalf of which the processor is acting, and, where applicable, of the controller's or the processor's representative, and the data protection officer;
+  * the categories of processing carried out on behalf of each controller;
+  * optional (linked to a checkbox if third country or internation organisation are recipient): ID of the recipient.
+  * optional: (Checkbox in the case of transfers referred to in the 2nd subparagraph of Article 49(1)): the documentation of suitable safeguards
+  * a general description of the technical and organisational security measures referred to in Article 32(1).
+```
 
 ### Link between the register and the existing objects
 
