@@ -25,6 +25,8 @@ In the second step, a mechanism will be in place to link the register and existi
 
 
 ### The register
+All the fields which have to be stored on the database for one entry of the register are defined in the Article 30 of GDPR "Records of processing activities". 
+
 
 ### Link between the register and the existing objects
 
