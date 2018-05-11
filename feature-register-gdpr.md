@@ -43,7 +43,7 @@ All the fields which have to be stored on the database for one entry of the regi
 
 * A list for all processor containing :  
 ```
-  * the name and contact details of the processor(s) or processors and of each controller on behalf of which the processor is acting, and, where applicable, of the controller's or the processor's representative, and the data protection officer;
+  * the name and contact details of the processor(s) and of each controller on behalf of which the processor is acting, and, where applicable, of the controller's or the processor's representative, and the data protection officer;
   * the categories of processing carried out on behalf of each controller;
   * optional (linked to a checkbox if third country or internation organisation are recipient): ID of the recipient.
   * optional: (Checkbox in the case of transfers referred to in the 2nd subparagraph of Article 49(1)): the documentation of suitable safeguards
