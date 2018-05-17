@@ -10,6 +10,18 @@ Step 2: The final goal is to facilitate the realisation of a DPIA and a link bet
 
 
 ## Front End Specifications
+It's important that the UI is friendly to avoid errors. The UI has to provide a lot of tooltips to help users to fill his register.
+
+[[images/cdc_registre_layout.PNG]]
+
+1. The list of all treatments will be accessible via the contextual menu of MONARC.
+2. The list of treatment is managed simply like the tab of a web browser, click on the + to add a treatment.
+3. In this part, there is all the information concerning the controller. All the information which has to be here is described in the back end specifications.
+4. In this part, there is all the information concerning the processor. All the information which has to be here is described in the back end specifications.
+
+The interface to encode will be as usual friendly, and will take account all the optional fields.
+
+MONARC will propose from the second treatment to reuse the information already processed.  
 
 
 ## Back End Specifications
@@ -49,6 +61,11 @@ All the fields which have to be stored on the database for one entry of the regi
   * optional: (Checkbox in the case of transfers referred to in the 2nd subparagraph of Article 49(1)): the documentation of suitable safeguards
   * a general description of the technical and organisational security measures referred to in Article 32(1).
 ```
+
+
+### Export of the register
+
+The register will be exportable in a word document and in a csv file.
 
 ### Link between the register and the existing objects
 
