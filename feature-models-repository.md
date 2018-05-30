@@ -27,3 +27,8 @@ Database: SQLAlchemy. Evaluate the pros/cons of using MongoDB (MongoEngine)
 HTML/JavaScript for the front-end (edition of JSON file). Some ideas:
 - http://jsoneditoronline.org/
 - https://github.com/jdorn/json-editor/
+
+
+# Prototype
+
+https://github.com/cedricbonhomme/MOSP
