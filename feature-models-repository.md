@@ -5,13 +5,11 @@ The models should be validated with JSON schemas.
 
 This will be a separated component of MONARC. And ideally also used for the MISP models.
 
-
 ## Requirements
 
 - friendly Web user interface to create and update models;
 - validation of JSON models with JSON schema;
 - REST API in order to interact programmatically with the models (at least ability to list models and get details about a model).
-
 
 
 # Rationale and Goals
@@ -31,4 +29,4 @@ HTML/JavaScript for the front-end (edition of JSON file). Some ideas:
 
 # Prototype
 
-https://github.com/cedricbonhomme/MOSP
+https://github.com/CASES-LU/MOSP
