@@ -23,8 +23,8 @@ This will be a separated component of MONARC. And ideally also used for the MISP
 The tool should preferably be developed with a Python back-end (for example with Flask).  
 Database: SQLAlchemy. Evaluate the pros/cons of using MongoDB (MongoEngine)  
 HTML/JavaScript for the front-end (edition of JSON file). Some ideas:
-- http://jsoneditoronline.org/
-- https://github.com/jdorn/json-editor/
+- http://jsoneditoronline.org
+- https://github.com/json-editor/json-editor
 
 
 # Prototype
