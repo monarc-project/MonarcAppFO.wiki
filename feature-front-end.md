@@ -1,0 +1,1 @@
+Some relatively good news: https://blog.angular.io/stable-angularjs-and-long-term-support-7e077635ee9c
