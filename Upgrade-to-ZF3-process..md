@@ -1,5 +1,5 @@
 1. Merge "zm-core", "zm-client", "zm-backoffice" branches 'feature/upgrade-to-zf3' to 'master'
-2. Update those dependencies (listed in the point 1) of "MonarcAppFO", "MonarcAppBO" to master branch (in composer.json).
+2. Update those dependencies (listed in the point 1) of "MonarcAppFO", "MonarcAppBO" and "zm-client", "zm-backoffice" to master branch (in composer.json).
 3. Merge "MonarcAppFO" and "MonarcAppBO" branches 'feature/upgrade-to-zf3' to 'master'
 4. Merge Ansible branch 'feature/upgrade-to-zf3' to master
 5. Upgrade formation.monarc.lu with the upgrade script.
