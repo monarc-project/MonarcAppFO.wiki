@@ -1,4 +1,4 @@
-1. Merge "zm-core", "zm-client", "zm-backoffice"  and "phpword" branches 'feature/upgrade-to-zf3' to 'master'
+1. Merge "zm-core", "zm-client", "zm-backoffice" branches 'feature/upgrade-to-zf3' to 'master'
 2. Update those dependencies (listed in the point 1) of "MonarcAppFO", "MonarcAppBO" to master branch (in composer.json).
 3. Merge "MonarcAppFO" and "MonarcAppBO" branches 'feature/upgrade-to-zf3' to 'master'
 4. Publish "MonarcAppFO" and "MonarcAppBO" on http://packagist.org
