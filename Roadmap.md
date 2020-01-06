@@ -6,7 +6,7 @@ Below a mid-term roadmap for important features.
 2  | [Custom templates for the deliveries per instances](feature-custom-templates) | ✓ | Introduced in [MONARC 2.3.0](https://github.com/monarc-project/MonarcAppFO/releases/tag/v2.3.0)
 3  | [SOA & GAP Analysis specifications](feature-SOA&GAP)  |  Work in Progress |
 4  | Improving translation management    | Open | Issue [#7](https://github.com/monarc-project/MonarcAppFO/issues/7)
-5  | Replacing the back office by [Organizations](feature-organizations) | Specifications and models |
-6  | [Register for GDPR](feature-register-gdpr) | Specifications in progress |
-7  | [Repository for models](feature-models-repository) | Work In Progress | Proof of Concept ready
-8  | [New front end framework](feature-front-end)  | Stalled  | First tests was planed with Vue.js. Need to be implemented step by step, by replacing some parts of the app.
+5  | [Register for GDPR](feature-register-gdpr) | Specifications in progress |
+6  | [Repository for models](feature-models-repository) | Work In Progress | Proof of Concept ready
+7  | Replacing the BackOffice by [Organizations](feature-organizations) | Specifications and models | Considered to go with the concept for the version 3.
+8  | [New front end framework](feature-front-end)  | Stalled  | First tests was planed with Vue.js. Need to be implemented step by step, by replacing some parts of the app. Considered to go with the concept for the version 3.
