@@ -9,4 +9,4 @@ Below a mid-term roadmap for important features.
 5  | Replacing the back office by [Organizations](feature-organizations) | Specifications and models |
 6  | [Register for GDPR](feature-register-gdpr) | Specifications in progress |
 7  | [Repository for models](feature-models-repository) | Work In Progress | Proof of Concept ready
-8  | [New front end framework](feature-front-end)  | Stalled  | First tests was planed with Vue.js
+8  | [New front end framework](feature-front-end)  | Stalled  | First tests was planed with Vue.js. Need to be implemented step by step, by replacing some parts of the app.
