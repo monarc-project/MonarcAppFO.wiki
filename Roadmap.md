@@ -3,9 +3,9 @@ Below a mid-term roadmap for important features.
 ## Table of Contents  
 * [Community, sharing and dashboard](#community)  
 * [Link with GDPR](#gdpr)  
-* [Random ideas](#ideas)  
-* [Most wanted by community](#wanted)
 * [MISC](#misc)
+* [Most wanted by community](#wanted)
+* [Random ideas](#ideas)  
 
 
 
