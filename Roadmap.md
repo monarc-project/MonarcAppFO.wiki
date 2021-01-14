@@ -5,8 +5,8 @@ Below a mid-term roadmap for important features.
 * [Link with GDPR](#gdpr)  
 * [MISC](#misc)  
 * [Random ideas](#ideas)  
-* [MISC](#misc)
 * [Most wanted by community](#wanted)
+* [MISC](#misc)
 
 
 
@@ -53,16 +53,6 @@ Improving translation management    | Open | Issue [#7](https://github.com/monar
 
 
 
-<a name="ideas"/>
-
-### Random ideas
-
- Feature                            |     State     |    Comment
------------------------------------ | ------------- | -------------
-Replacing the BackOffice by [Organizations](feature-organizations) | Specifications and models | Considered to go with the concept for the version 3.
-
-
-
 <a name="wanted"/>
 
 ### Most wanted by community
@@ -73,3 +63,14 @@ Replacing the BackOffice by [Organizations](feature-organizations) | Specificati
  Feature                            |     State     |    Comment
 ----------------------------------- | ------------- | -------------
 Custom impacts |  | 
+
+
+
+
+<a name="ideas"/>
+
+### Random ideas
+
+ Feature                            |     State     |    Comment
+----------------------------------- | ------------- | -------------
+Replacing the BackOffice by [Organizations](feature-organizations) | Specifications and models | Considered to go with the concept for the version 3.
