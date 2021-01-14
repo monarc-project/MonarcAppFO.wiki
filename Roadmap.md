@@ -23,7 +23,7 @@ Below a mid-term roadmap for important features.
 
  Feature                            |     State     |    Comment
 ----------------------------------- | ------------- | -------------
-[Repository for models](feature-models-repository) | Work In Progress | Repository publicly available
+[Repository for models](feature-models-repository) | Work In Progress | Repository [publicly available](https://objects.monarc.lu)
 [Sharing of objects](feature-sharing-objects) |  | 
 
 
