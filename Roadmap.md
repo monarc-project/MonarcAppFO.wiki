@@ -17,7 +17,7 @@ Below a mid-term roadmap for important features.
  Feature                            |     State     |    Comment
 ----------------------------------- | ------------- | -------------
 [Local Dashboard](feature-dashboard)      |     ✓             | First release introduced in [MONARC 2.4.0](https://github.com/monarc-project/MonarcAppFO/releases/tag/v2.4.0)
-[Global Dashboard](feature-global-dashboard)      | Work in Progress | 
+[Global Dashboard](feature-global-dashboard)      | Work in Progress | First release introduced in [MONARC 2.10.1](https://github.com/monarc-project/MonarcAppFO/releases/tag/v2.10.1)
 [Weather forecast](feature-dashboard)      | Work in early state | 
 
 
