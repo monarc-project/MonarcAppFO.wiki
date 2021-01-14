@@ -1,5 +1,16 @@
 Below a mid-term roadmap for important features.
 
+## Table of Contents  
+* [Community, sharing and dashboard](#community)  
+* [Link with GDPR](#gdpr)  
+* [MISC](#misc)  
+* [Random ideas](#ideas)  
+* [MISC](#misc)
+* [Most wanted by community](#wanted)
+
+
+
+<a name="community"/>
 
 ### Community, sharing and dashboard
 
@@ -10,9 +21,6 @@ Below a mid-term roadmap for important features.
 [Weather forecast](feature-dashboard)      | Work in early state | 
 
 
-
-
-
  Feature                            |     State     |    Comment
 ----------------------------------- | ------------- | -------------
 [Repository for models](feature-models-repository) | Work In Progress | Repository publicly available
@@ -20,6 +28,7 @@ Below a mid-term roadmap for important features.
 
 
 
+<a name="gdpr"/>
 
 ### Link with GDPR
 
@@ -28,6 +37,9 @@ Below a mid-term roadmap for important features.
 ----------------------------------- | ------------- | -------------
 [Register for GDPR](feature-register-gdpr) | Specifications in progress | Considered to improve the implementation and way of use the feature with the version 3.
 
+
+
+<a name="misc"/>
 
 ### Misc
 
@@ -40,12 +52,18 @@ Below a mid-term roadmap for important features.
 Improving translation management    | Open | Issue [#7](https://github.com/monarc-project/MonarcAppFO/issues/7)
 
 
+
+<a name="ideas"/>
+
 ### Random ideas
 
  Feature                            |     State     |    Comment
 ----------------------------------- | ------------- | -------------
 Replacing the BackOffice by [Organizations](feature-organizations) | Specifications and models | Considered to go with the concept for the version 3.
 
+
+
+<a name="wanted"/>
 
 ### Most wanted by community
 
