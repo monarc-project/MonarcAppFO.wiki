@@ -45,3 +45,13 @@ Improving translation management    | Open | Issue [#7](https://github.com/monar
  Feature                            |     State     |    Comment
 ----------------------------------- | ------------- | -------------
 Replacing the BackOffice by [Organizations](feature-organizations) | Specifications and models | Considered to go with the concept for the version 3.
+
+
+### Most wanted by community
+
+... which also might be interesting for us.
+
+
+ Feature                            |     State     |    Comment
+----------------------------------- | ------------- | -------------
+Custom impacts |  | 
