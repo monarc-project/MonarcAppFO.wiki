@@ -24,7 +24,7 @@ Below a mid-term roadmap for important features.
  Feature                            |     State     |    Comment
 ----------------------------------- | ------------- | -------------
 [Repository for models](feature-models-repository) | Work In Progress | Repository [publicly available](https://objects.monarc.lu)
-[Sharing of objects](feature-sharing-objects) |  | 
+[Sharing of objects](feature-sharing-objects) |  | Consists of improving import and export of objects between MONARC and MOSP. Also defining precise schemas and improving current definitions (with backward compatibility when possible)
 
 
 
