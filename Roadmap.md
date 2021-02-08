@@ -49,7 +49,7 @@ Below a mid-term roadmap for important features.
 [Custom templates for the deliveries per instances](feature-custom-templates) | ✓ | Introduced in [MONARC 2.3.0](https://github.com/monarc-project/MonarcAppFO/releases/tag/v2.3.0)
 [SOA & GAP Analysis specifications](feature-SOA&GAP)  | Work in Progress | First version included in MONARC with visualisations in the local dashboard.
 Improving translation management    | Open | Issue [#7](https://github.com/monarc-project/MonarcAppFO/issues/7)
-LDAP integration    | Open | Issue [#22]https://github.com/monarc-project/MonarcAppFO/issues/22
+LDAP integration    | Open | Issue [#22](https://github.com/monarc-project/MonarcAppFO/issues/22)
 
 
 
